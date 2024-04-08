@@ -1,5 +1,5 @@
 - [PNAS](https://www.pnas.org/doi/epdf/10.1073/pnas.2307372120)
-    - [PDF](Proj/Research/Estimating conflict losses and reporting biases copy.pdf)
+    - [PDF](https://github.com/jay10n/Math-CSCE-440-Final-Project/blob/75088839aa3f0e7cd063168363abc48e9b1f8c7e/Proj/Research/Estimating%20conflict%20losses%20and%20reporting%20biases%20copy.pdf)
 
 ## Ukraine State Reports:
 - [Military](https://www.mil.gov.ua/news/2024/03/27/pona-1000-okupantiv-27-artilerijskih-sistem-–-zagalni-vtrati-rosiyan-za-dobu/)
