@@ -5,5 +5,5 @@ Welcome to the Math-CSCE-440-Final-Project wiki!
 * [[Plan]]
 * [[Research]]
 * [[Midterm Report (Outline)]]
-* [[Final Report]]
+* [[Final Report (Outline)]]
 * [[Presentation Slides]]
